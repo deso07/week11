@@ -1,0 +1,21 @@
+{
+  "cluster": "devnet",
+  "clmmProgram": "DRayAUgENGQBKVaX8owNhgzkEDyoHTGVEGHVJT1E9pfH",
+  "tokenA": "3RxPercdS4ZwMmvEzqvy7T8Th24RgsMvJVozxVUojVt4",
+  "tokenB": "E2RwYaGt2hen4RyWyiiYB5BcjUZkCU6JV6M1PdbZPNMp",
+  "poolId": "9k5sPxi1QDsNf4U5ztHMikAB2wqPpre6tb9DaFGugvsv",
+  "ammConfig": "CD4aJtX11cqTCAc83nxSPkkh5JW2yjD6uwHeovjqQ1qu",
+  "positionNft": "E681YZUFVbrfEYdfAjJUcYqBACzBTdDe3c8DihzBu8By",
+  "personalPosition": "J3ETVPdcSFKm15qxWXaSn8vG7w1m7M1ksgVekheDyk2B",
+  "txPool": "3qb6PmrMHbxGGUqQSfYVejoxr1ZBs1mRTppog3vSDRAyknW3jhStjcgaRBWGzjK5ybxCdFueBAQeFsqqJxQUJmbh",
+  "txPosition": "4L3bDGp27WnPjJnPK3op75FNgBTsrBA67joxQkpgUvA37ddPiKLED5tdS58hd6VfJXBdvZN9bLVCHhT93wKSyNTZ",
+  "feeRate": 2500,
+  "tickSpacing": 60,
+  "priceNow": 1,
+  "range": [
+    0.9,
+    1.1
+  ],
+  "tickLower": -1080,
+  "tickUpper": 960
+}
